@@ -1,3 +1,5 @@
+package homework5
+
 fun hasConsistentSeats(
     limits: Map<String, Int>,
     assigned: Map<String, String>,

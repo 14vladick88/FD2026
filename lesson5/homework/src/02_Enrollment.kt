@@ -1,3 +1,13 @@
+package homework5
+
+data class Application(val student: String, val preferences: List<String>)
+
+data class Enrollment(
+    val assigned: Map<String, String>,
+    val waiting: List<String>,
+    val remaining: Map<String, Int>,
+)
+
 fun enroll(applications: List<Application>, limits: Map<String, Int>): Enrollment {
     val assigned = mutableMapOf<String, String>()
     val waiting = mutableListOf<String>()
