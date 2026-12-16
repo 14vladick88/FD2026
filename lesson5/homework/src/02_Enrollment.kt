@@ -1,5 +1,3 @@
-package homework5
-
 fun enroll(applications: List<Application>, limits: Map<String, Int>): Enrollment {
     val assigned = mutableMapOf<String, String>()
     val waiting = mutableListOf<String>()
